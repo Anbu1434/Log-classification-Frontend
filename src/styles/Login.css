@@ -1,0 +1,175 @@
+/* src/styles/Login.css */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.login-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  padding: 48px;
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+}
+
+.login-header {
+  margin-bottom: 32px;
+}
+
+.login-subtitle{
+    margin-bottom: 13px;
+    color: #060505;
+    font-size: 18px;
+}
+
+.login-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 8px;
+}
+
+.login-header p {
+  font-size: 16px;
+  color: #718096;
+  margin: 0;
+}
+
+.clerk-container {
+  margin-top: 24px;
+}
+
+/* Tablet devices (portrait) */
+@media (max-width: 768px) {
+  .login-card {
+    padding: 40px 32px;
+    max-width: 420px;
+  }
+
+  .login-header h1 {
+    font-size: 28px;
+  }
+
+  .login-header p {
+    font-size: 15px;
+  }
+}
+
+/* Mobile devices (landscape) */
+@media (max-width: 640px) {
+  .login-container {
+    padding: 16px;
+  }
+
+  .login-card {
+    padding: 32px 24px;
+    border-radius: 12px;
+  }
+
+  .login-header {
+    margin-bottom: 24px;
+  }
+
+  .login-header h1 {
+    font-size: 24px;
+  }
+
+  .login-header p {
+    font-size: 14px;
+  }
+}
+
+/* Small mobile devices (portrait) */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 12px;
+  }
+
+  .login-card {
+    padding: 24px 20px;
+    border-radius: 10px;
+  }
+
+  .login-header {
+    margin-bottom: 20px;
+  }
+
+  .login-header h1 {
+    font-size: 22px;
+  }
+
+  .login-header p {
+    font-size: 13px;
+  }
+
+  .clerk-container {
+    margin-top: 20px;
+  }
+}
+
+/* Very small devices */
+@media (max-width: 360px) {
+  .login-card {
+    padding: 20px 16px;
+  }
+
+  .login-header h1 {
+    font-size: 20px;
+  }
+
+  .login-header p {
+    font-size: 12px;
+  }
+}
+
+/* Landscape orientation adjustments */
+@media (max-height: 600px) and (orientation: landscape) {
+  .login-container {
+    padding: 12px;
+  }
+
+  .login-card {
+    padding: 24px;
+    max-width: 90vw;
+  }
+
+  .login-header {
+    margin-bottom: 16px;
+  }
+
+  .login-header h1 {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+
+  .login-header p {
+    font-size: 13px;
+  }
+
+  .clerk-container {
+    margin-top: 16px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1200px) {
+  .login-card {
+    padding: 56px;
+    max-width: 520px;
+  }
+
+  .login-header h1 {
+    font-size: 36px;
+  }
+
+  .login-header p {
+    font-size: 17px;
+  }
+}
